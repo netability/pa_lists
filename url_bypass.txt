@@ -371,3 +371,4 @@ balancer11.netdania.com
 *.keychron.com
 *.kyoceradocumentsolutions.com
 *.fingertec.com
+cdn.banana.ch
