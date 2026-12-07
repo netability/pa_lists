@@ -373,3 +373,4 @@ balancer11.netdania.com
 *.fingertec.com
 cdn.banana.ch
 cdn.oneget.org
+pathfin.ai
