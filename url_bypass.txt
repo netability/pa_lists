@@ -372,3 +372,4 @@ balancer11.netdania.com
 *.kyoceradocumentsolutions.com
 *.fingertec.com
 cdn.banana.ch
+cdn.oneget.org
