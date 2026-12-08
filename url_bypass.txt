@@ -374,3 +374,5 @@ balancer11.netdania.com
 cdn.banana.ch
 cdn.oneget.org
 pathfin.ai
+production.cloudflare.docker.com
+registry.npmjs.org
