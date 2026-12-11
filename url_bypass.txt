@@ -1,14 +1,14 @@
 *.socloud.sg
 *.netability-cloud.sg
 *.netability.sg
+netability.sg
 *.cloudfront.net
-*.amazonaws.com
 *.s3.amazonaws.com
 s3-3-w.amazonaws.com
 *.blob.core.windows.net
 *.azurewebsites.net
 europe-west1-datatube-240519.cloudfunctions.net
-us-east4-chkp-gcp-rnd-threat-hunt-box.cloudfunctions.net/prod-gcp-contractprovider
+us-east4-chkp-gcp-rnd-threat-hunt-box.cloudfunctions.net
 *.cloudflaressl.com
 *.myracloud.com
 mask.icloud.com
